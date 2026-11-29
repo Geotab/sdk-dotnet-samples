@@ -8,3 +8,5 @@ obj/
 Properties/
 
 .vscode/
+
+.DS_Store
