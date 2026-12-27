@@ -11,6 +11,6 @@
     <ServerGarbageCollection>true</ServerGarbageCollection>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Geotab.Checkmate.ObjectModel" Version="11.149.668" />
+    <PackageReference Include="Geotab.Checkmate.ObjectModel" Version="11.157.0" />
   </ItemGroup>
 </Project>
