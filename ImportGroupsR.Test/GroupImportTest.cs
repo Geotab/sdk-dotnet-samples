@@ -60,8 +60,8 @@ namespace ImportGroupsR.Test
             {
                 if (iterationCount == 0)
                 {
-                    Assert.Equal(group.Name, FirstLineParentName);
-                    Assert.Equal(group.Reference, FirstLineParentSreference);
+                    Assert.Equal(FirstLineParentName, group.Name);
+                    Assert.Equal(FirstLineParentSreference, group.Reference);
                 }
                 else
                 {
@@ -938,7 +938,7 @@ namespace ImportGroupsR.Test
                         includeDirectChildrenOnlyGroups = [group];
                         break;
                     default:
-                        Assert.True(false, $"Invalid GroupToReportAssociation: {groupToReportAssociation} specified!");
+                        Assert.Fail($"Invalid GroupToReportAssociation: {groupToReportAssociation} specified!");
                         break;
                 }
                 var report = testValueHelper.GetCustomReportSchedule($"Report{reportNumber}", reportDestination, scopeGroups, includeAllChildrenGroups, includeDirectChildrenOnlyGroups); // Call the instance method
@@ -952,7 +952,7 @@ namespace ImportGroupsR.Test
         {
             if (!lookupSreferenceToGroupFromDbForVerification.TryGetValue(groupSreference, out Group group))
             {
-                Assert.False(true, $"Group with SReference {groupSreference} is not in the database.");
+                Assert.Fail($"Group with SReference {groupSreference} is not in the database.");
             }
             return group;
         }
